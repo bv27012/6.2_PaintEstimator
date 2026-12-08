@@ -22,6 +22,11 @@ void totalSQFT(int& rooms, int& sqft, int& count, int& totalsqft)
 	cout << "Total: " << totalsqft << " sq. ft." << endl;
 }
 
+void totalGal(int& totalsqft, const double galSQFT)
+{
+
+}
+
 
 int main()
 {
