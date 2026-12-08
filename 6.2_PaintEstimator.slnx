@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="6.2_PaintEstimator.vcxproj" />
+  <Project Path="6.2_PaintEstimator.vcxproj" Id="ba60508d-71f2-4e1c-9f2a-db80e9d058d4" />
 </Solution>
